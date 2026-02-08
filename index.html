@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header class="contanier">
+        <nav>
+            <div class="logo">
+                   <img src="./images/Recipeicons.png" alt=""> 
+                   <h4><span>R</span>ecipe <span>App</span></h4>
+            </div>
+            <form id="searchForm">
+                <input 
+                  type="text" placeholder="search for Recipe ..."
+                  class="searchBox"
+                />
+                <button
+                  type="submit" class="searchBtn">Search
+                </button>
+            </form>
+        </nav>
+    </header>
+     <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="animate">Experience Culinary Excellence</h1>
+            <p class="animate delay-1">Discover the perfect blend of traditional flavors and modern techniques in our award-winning restaurant</p>
+            <div class="animate delay-2">
+                <a href="#menu" class="btn">View Menu</a>
+                <a href="#contact" class="btn btn-outline">Reserve Table</a>
+            </div>
+        </div>
+    </section>
+    <main>
+        <section class="our-menu">
+            <div class="contanier">
+                <button class="btn">All</button>
+                <form id="searchForm">
+                <input 
+                  type="text" placeholder="search for Recipe ..."
+                  class="searchBox"
+                />
+                <button
+                  type="submit" class="searchBtn">Search
+                </button>
+            </form>
+            </div>
+            <div class="recipe-container">
+                <div class="title">
+                     <h2>Search your favourite Recipes<h2>
+                </div>
+            </div>
+       
+            <div class="recipe-details">
+                <button type="button" class="recipe-close-btn">X</button>
+                <div class="recipe-details-content"></div>
+            </div>
+
+        </section>
+    </main>
+<div class="footer">
+     <div class="footer-bottom">
+        © 2025 RecipeApp — All rights reserved.
+    </div>
+
+    <div class="footer-icon">
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
